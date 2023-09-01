@@ -1,1 +1,3 @@
-Welcome to the flickmemo-api wiki!
+Welcome to the Flickmemo wiki!
+
+Check the pages on the right menu.
